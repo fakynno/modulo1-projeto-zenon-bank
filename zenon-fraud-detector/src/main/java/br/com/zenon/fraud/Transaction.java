@@ -9,6 +9,6 @@ public record Transaction(int step, String type, BigDecimal amount, OriginCustom
                           DestinyCustomer destinyCustomer, boolean isFraud, boolean isFlaggedFraud) {
 
     public enum type {
-        PAYMENT,TRANSFER,CASH_IN,CASH_OUT,DEBIT;
+        PAYMENT,TRANSFER,CASH_IN,CASH_OUT,DEBIT
     }
 }
